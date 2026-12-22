@@ -1,0 +1,50 @@
+{
+  "name": "@pablobp10/opencode-session-snapshot",
+  "version": "0.0.1",
+  "description": "OpenCode plugin: injects a <=1.5KB session snapshot (git state, directory layout, manifests) to avoid cold exploration.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "plugin",
+    "agent",
+    "context",
+    "snapshot",
+    "token-optimization",
+    "session-start",
+    "ai"
+  ],
+  "license": "MIT",
+  "author": "pablobp10",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pablobp10/opencode-session-snapshot.git"
+  },
+  "homepage": "https://github.com/pablobp10/opencode-session-snapshot#readme",
+  "bugs": {
+    "url": "https://github.com/pablobp10/opencode-session-snapshot/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "*"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    }
+  }
+}
